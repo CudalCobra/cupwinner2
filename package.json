@@ -1,0 +1,14 @@
+{
+  "name": "worldcup-live-predictor-vercel",
+  "private": true,
+  "version": "1.0.0",
+  "description": "2026 World Cup live predictor for StackBlitz + GitHub + Vercel",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "devDependencies": {
+    "vercel": "^41.0.0"
+  }
+}
+}
